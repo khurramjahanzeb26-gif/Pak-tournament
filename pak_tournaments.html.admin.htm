@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAK TOURNAMENTS | Free Fire Esports</title>
+<style>
+:root{--bg:#080d18;--panel:#111a2b;--panel2:#172338;--text:#f4f7fb;--muted:#a8b4c8;--green:#22c55e;--cyan:#38bdf8;--line:#26354d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% 0%,#17304b 0,transparent 32%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,Roboto,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:5;background:#080d18eF;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:16px}.brand{font-weight:900;letter-spacing:.5px;font-size:1.12rem}.brand span{color:var(--green)}nav{display:flex;gap:22px;color:var(--muted);font-size:.94rem}nav a:hover{color:white}
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:11px;padding:11px 17px;font-weight:800;background:var(--green);color:#06110a;cursor:pointer}.btn.secondary{background:#24344b;color:white;border:1px solid #3a4b64}.btn.small{padding:8px 12px;font-size:.88rem}
+.hero{padding:76px 0 56px}.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:32px;align-items:center}.eyebrow{color:#86efac;font-weight:800;letter-spacing:2px;text-transform:uppercase;font-size:.78rem}.hero h1{font-size:clamp(2.5rem,6vw,4.8rem);line-height:.98;margin:14px 0}.hero h1 span{color:var(--green)}.hero p{color:var(--muted);max-width:580px}.hero-card{background:linear-gradient(145deg,#1a3653,#111a2b 68%);border:1px solid #35506b;border-radius:24px;padding:26px;min-height:260px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 70px #0005}.hero-card .big{font-size:3.2rem}.hero-card strong{font-size:1.45rem}.pills{display:flex;gap:9px;flex-wrap:wrap;margin-top:22px}.pill{border:1px solid #36506a;background:#13243a;color:#d7e8f7;padding:6px 11px;border-radius:99px;font-size:.8rem}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:10px auto 56px}.stat,.card,.form-card{background:var(--panel);border:1px solid var(--line);border-radius:17px;padding:19px}.stat b{font-size:1.6rem;display:block}.stat span,.muted{color:var(--muted);font-size:.9rem}
+section{padding:24px 0 52px}.section-head{display:flex;align-items:end;justify-content:space-between;gap:15px;margin-bottom:20px}.section-head h2{font-size:1.8rem;margin:0}.filters{display:flex;gap:8px;flex-wrap:wrap}.filter{border:1px solid var(--line);background:var(--panel);color:var(--muted);padding:8px 13px;border-radius:99px;cursor:pointer}.filter.active{background:#153b2a;border-color:#237a45;color:#bbf7d0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{display:flex;flex-direction:column;gap:11px}.card-top{display:flex;justify-content:space-between;gap:10px;align-items:center}.tag{font-size:.75rem;font-weight:800;padding:5px 9px;border-radius:8px;background:#123b29;color:#86efac}.tag.paid{background:#3b2d15;color:#fcd34d}.card h3{margin:0;font-size:1.15rem}.details{display:grid;grid-template-columns:1fr 1fr;gap:8px;color:var(--muted);font-size:.87rem}.details b{display:block;color:white;font-size:.95rem}.card .btn{width:100%;margin-top:auto}.empty{display:none;color:var(--muted);padding:20px}
+.two-col{display:grid;grid-template-columns:1fr 1fr;gap:18px}.form-card h3{margin-top:0}.field{display:flex;flex-direction:column;gap:6px;margin:12px 0}.field label{font-size:.88rem;color:#d5deea}.field input,.field select,.field textarea{width:100%;background:#0b1322;color:white;border:1px solid #33445d;border-radius:10px;padding:12px;font:inherit}.field input:focus,.field select:focus{outline:2px solid #22c55e}.notice{border-left:3px solid #fbbf24;background:#2b2415;color:#fce7a6;padding:12px 14px;border-radius:8px;font-size:.88rem}
+footer{border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.86rem}.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#dcfce7;color:#14532d;padding:12px 18px;border-radius:12px;font-weight:700;display:none;z-index:10;box-shadow:0 8px 30px #0008}
+@media(max-width:800px){.hero-grid,.two-col{grid-template-columns:1fr}.grid{grid-template-columns:repeat(2,1fr)}nav{gap:12px}.nav{height:auto;min-height:68px;flex-wrap:wrap;padding:12px 0}}
+@media(max-width:540px){nav{width:100%;justify-content:space-between;font-size:.83rem}.grid{grid-template-columns:1fr}.stats{gap:8px}.stat{padding:13px}.stat b{font-size:1.25rem}.hero{padding-top:48px}.section-head{align-items:start;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <a class="brand" href="#">🇵🇰 PAK <span>TOURNAMENTS</span></a>
+  <nav><a href="#tournaments">Tournaments</a><a href="#register">Register</a><a href="#leaderboard">Leaderboard</a><a href="#admin">Admin</a></nav>
+  <a class="btn small" href="#tournaments">Join a match</a>
+</div></header>
+<main>
+<section class="hero"><div class="wrap hero-grid">
+  <div><div class="eyebrow">Pakistan Free Fire Community</div><h1>PLAY HARD.<br><span>WIN BIG.</span></h1>
+    <p>Find community-run Free Fire matches, register your squad, and follow tournament results — all in one place.</p>
+    <div class="pills"><span class="pill">Solo • Duo • Squad</span><span class="pill">Free & paid listings</span><span class="pill">Pakistan region</span></div>
+    <p style="margin-top:26px"><a class="btn" href="#tournaments">Explore tournaments</a></p>
+  </div>
+  <div class="hero-card"><div class="big">🏆</div><div><strong>Your next match starts here.</strong><p class="muted">Discover events and register with your in-game details.</p></div><div class="pills"><span class="pill">FAIR PLAY</span><span class="pill">COMMUNITY ESPORTS</span></div></div>
+</div></section>
+<div class="wrap stats">
+  <div class="stat"><b>3</b><span>Match formats</span></div><div class="stat"><b>PK</b><span>Region focus</span></div><div class="stat"><b>24/7</b><span>Browse listings</span></div>
+</div>
+<section id="tournaments"><div class="wrap">
+  <div class="section-head"><div><div class="eyebrow">Find your lobby</div><h2>Upcoming tournaments</h2></div>
+  <div class="filters"><button class="filter active" data-filter="all">All</button><button class="filter" data-filter="free">Free entry</button><button class="filter" data-filter="paid">Paid entry</button></div></div>
+  <div class="grid" id="cards">
+    <article class="card" data-type="free"><div class="card-top"><span class="tag">FREE ENTRY</span><span class="muted">#PT001</span></div><h3>Weekend Squad Clash</h3><div class="details"><div>Format<b>Squad</b></div><div>Entry<b>Free</b></div><div>Region<b>Pakistan</b></div><div>Schedule<b>To be announced</b></div></div><p class="muted">Gather your team and compete in a community room.</p><button class="btn register-btn" data-event="Weekend Squad Clash">Register interest</button></article>
+    <article class="card" data-type="free"><div class="card-top"><span class="tag">FREE ENTRY</span><span class="muted">#PT002</span></div><h3>Solo Skills Arena</h3><div class="details"><div>Format<b>Solo</b></div><div>Entry<b>Free</b></div><div>Region<b>Pakistan</b></div><div>Schedule<b>To be announced</b></div></div><p class="muted">A solo community match for players who want to compete.</p><button class="btn register-btn" data-event="Solo Skills Arena">Register interest</button></article>
+    <article class="card" data-type="paid"><div class="card-top"><span class="tag paid">PAID LISTING</span><span class="muted">#PT003</span></div><h3>Pro Duo Showdown</h3><div class="details"><div>Format<b>Duo</b></div><div>Entry<b>Organizer-set</b></div><div>Region<b>Pakistan</b></div><div>Schedule<b>To be announced</b></div></div><p class="muted">Paid-event listing placeholder. Verify the organizer and all rules first.</p><button class="btn secondary register-btn" data-event="Pro Duo Showdown">Ask about event</button></article>
+  </div><p class="empty" id="empty">No tournaments in this category yet.</p>
+</div></section>
+<section id="register"><div class="wrap two-col">
+  <div><div class="eyebrow">Take your place</div><h2>Player registration</h2><p class="muted">Send an expression of interest for a listed community tournament. Your details are not sent to a server in this demo.</p>
+    <div class="notice">Safety note: Paid listings are informational only. This demo does not collect entry fees or process payments. Check event rules, organizer identity, and local requirements with a parent or trusted adult before considering any paid event.</div>
+  </div>
+  <form class="form-card" id="regForm"><h3>Join a tournament</h3>
+    <div class="field"><label for="player">Player name</label><input id="player" required maxlength="30" placeholder="Your player name"></div>
+    <div class="field"><label for="uid">Free Fire UID</label><input id="uid" required inputmode="numeric" pattern="[0-9]{5,15}" placeholder="Your in-game UID"></div>
+    <div class="field"><label for="format">Match format</label><select id="format"><option>Solo</option><option>Duo</option><option>Squad</option></select></div>
+    <div class="field"><label for="event">Tournament</label><select id="event"><option>Weekend Squad Clash</option><option>Solo Skills Arena</option><option>Pro Duo Showdown</option></select></div>
+    <button class="btn" type="submit">Submit interest</button><p class="muted" style="font-size:.8rem">Demo only: submission is shown on this device and is not delivered to an organizer.</p>
+  </form>
+</div></section>
+
+<section id="admin"><div class="wrap two-col">
+  <div><div class="eyebrow">Organizer tools</div><h2>Admin dashboard</h2>
+    <p class="muted">Demo admin area: manage tournament cards and publish sample leaderboard results on this device.</p>
+    <div class="notice">This is a local demo, not a secure online admin account. Changes stay in this browser only. Before publishing publicly, connect a real backend with private admin authentication.</div>
+  </div>
+  <div class="form-card">
+    <div id="adminLogin">
+      <h3>Admin access</h3>
+      <div class="field"><label for="adminPass">Demo admin password</label><input id="adminPass" type="password" placeholder="Enter demo password"></div>
+      <button class="btn" id="loginBtn" type="button">Log in as admin</button>
+      <p class="muted" style="font-size:.8rem">Demo password: PAKADMIN2026 (change before sharing this demo).</p>
+    </div>
+    <div id="adminTools" style="display:none">
+      <h3>Manage tournaments</h3>
+      <div class="field"><label for="newTitle">Tournament name</label><input id="newTitle" maxlength="45" placeholder="e.g. Friday Night Clash"></div>
+      <div class="field"><label for="newFormat">Format</label><select id="newFormat"><option>Solo</option><option>Duo</option><option>Squad</option></select></div>
+      <div class="field"><label for="newType">Entry type</label><select id="newType"><option value="free">Free entry</option><option value="paid">Paid listing</option></select></div>
+      <button class="btn" id="addTournament" type="button">Add tournament</button>
+      <div class="field"><label for="winnerName">Leaderboard player / team</label><input id="winnerName" maxlength="35" placeholder="Winner name"></div>
+      <button class="btn secondary" id="addWinner" type="button">Publish demo winner</button>
+      <button class="btn secondary" id="logoutBtn" type="button" style="margin-top:12px">Log out</button>
+    </div>
+  </div>
+</div></section>
+
+<section id="leaderboard"><div class="wrap"><div class="eyebrow">The top players</div><h2>Leaderboard</h2><div class="card"><p class="muted">No verified results have been published yet.</p><p>🏆 Tournament results will appear here after an organizer confirms them.</p></div></div></section>
+</main>
+<footer><div class="wrap">© 2026 PAK TOURNAMENTS · Community tournament demo · Not affiliated with Garena or Free Fire.</div></footer>
+<div class="toast" id="toast" role="status"></div>
+<script>
+const filters=[...document.querySelectorAll('.filter')], cards=[...document.querySelectorAll('#cards .card')], empty=document.getElementById('empty');
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(b=>b.classList.toggle('active',b===btn));let shown=0;cards.forEach(card=>{const visible=btn.dataset.filter==='all'||card.dataset.type===btn.dataset.filter;card.style.display=visible?'flex':'none';if(visible)shown++});empty.style.display=shown?'none':'block'}));
+document.querySelectorAll('.register-btn').forEach(btn=>btn.addEventListener('click',()=>{document.getElementById('event').value=btn.dataset.event;document.getElementById('register').scrollIntoView({behavior:'smooth'})}));
+document.getElementById('regForm').addEventListener('submit',e=>{e.preventDefault();const name=document.getElementById('player').value.trim();const uid=document.getElementById('uid').value.trim();if(!/^[0-9]{5,15}$/.test(uid)){showToast('Please enter a valid 5–15 digit UID.');return}showToast('Interest recorded on this device, '+name+'!');e.target.reset()});
+
+const loginBtn=document.getElementById('loginBtn');
+loginBtn.addEventListener('click',()=>{
+  if(document.getElementById('adminPass').value==='PAKADMIN2026'){
+    document.getElementById('adminLogin').style.display='none';
+    document.getElementById('adminTools').style.display='block';
+    showToast('Demo admin access enabled.');
+  } else showToast('Incorrect demo password.');
+});
+document.getElementById('logoutBtn').addEventListener('click',()=>{
+  document.getElementById('adminTools').style.display='none';
+  document.getElementById('adminLogin').style.display='block';
+  document.getElementById('adminPass').value='';
+});
+document.getElementById('addTournament').addEventListener('click',()=>{
+  const title=document.getElementById('newTitle').value.trim();
+  if(!title){showToast('Enter a tournament name first.');return}
+  const type=document.getElementById('newType').value;
+  const format=document.getElementById('newFormat').value;
+  const article=document.createElement('article');article.className='card';article.dataset.type=type;
+  const top=document.createElement('div');top.className='card-top';
+  const tag=document.createElement('span');tag.className='tag'+(type==='paid'?' paid':'');tag.textContent=type==='paid'?'PAID LISTING':'FREE ENTRY';
+  const id=document.createElement('span');id.className='muted';id.textContent='#NEW';
+  top.append(tag,id);
+  const h=document.createElement('h3');h.textContent=title;
+  const details=document.createElement('div');details.className='details';
+  [['Format',format],['Entry',type==='paid'?'Organizer-set':'Free'],['Region','Pakistan'],['Schedule','To be announced']].forEach(([k,v])=>{const d=document.createElement('div');d.append(document.createTextNode(k));const b=document.createElement('b');b.textContent=v;d.append(b);details.append(d)});
+  const desc=document.createElement('p');desc.className='muted';desc.textContent='Added by the demo admin.';
+  const btn=document.createElement('button');btn.className='btn register-btn';btn.textContent='Register interest';btn.dataset.event=title;
+  btn.addEventListener('click',()=>{document.getElementById('event').add(new Option(title,title));document.getElementById('event').value=title;document.getElementById('register').scrollIntoView({behavior:'smooth'})});
+  article.append(top,h,details,desc,btn);document.getElementById('cards').append(article);
+  document.getElementById('newTitle').value='';showToast('Tournament added in this browser.');
+});
+document.getElementById('addWinner').addEventListener('click',()=>{
+  const name=document.getElementById('winnerName').value.trim();
+  if(!name){showToast('Enter a player or team name.');return}
+  const box=document.querySelector('#leaderboard .card');
+  box.innerHTML='';const p=document.createElement('p');p.textContent='🏆 '+name+' — Demo result';box.append(p);
+  document.getElementById('winnerName').value='';showToast('Demo winner published on this device.');
+});
+
+function showToast(msg){const t=document.getElementById('toast');t.textContent=msg;t.style.display='block';clearTimeout(window.toastTimer);window.toastTimer=setTimeout(()=>t.style.display='none',3200)}
+</script>
+</body></html>
